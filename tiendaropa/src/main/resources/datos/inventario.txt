@@ -1,0 +1,4 @@
+H01,Camisa Casual,Hombre,25.99,20
+H02,Jeans Slim Fit,Hombre,39.99,15
+M01,Vestido de Noche,Mujer,49.99,10
+M02,Blusa Floral,Mujer,19.99,30

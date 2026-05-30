@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com" xmlns:fx="http://javafx.com" fx:controller="com.example.tiendaropa.controller.LoginController" style="-fx-background-color: #f4f4f4;">
+    <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+    <Label text="CONTROL DE ACCESO" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;"/>
+    <TextField fx:id="txtUsuario" promptText="Nombre de Usuario"/>
+    <PasswordField fx:id="txtPassword" promptText="Contraseña"/>
+    <Button text="Ingresar al Sistema" onAction="#accionLogin" maxWidth="Infinity" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold;"/>
+</VBox>
